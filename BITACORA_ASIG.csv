@@ -1,0 +1,10 @@
+﻿VALIDACION DATOS MAESTRA_TDC,AVISO,40,"40 reglas revisadas · CORREO1 CORREO: 3 de 1790 (0.17 %, tolera 2.00 %)"
+VALIDACION DATOS MAESTRA_CONSUMO,AVISO,41,"41 reglas revisadas · CORREO1 CORREO: 5 de 4310 (0.12 %, tolera 2.00 %)"
+CARGA MAESTRA_HIPO,AVISO,0,No se encontró el archivo con el patrón indicado.
+ASIG AVISOS LLAVE,AVISO,1,Riesgos con otro RFC que el del DAT: 1 (99999999)
+TELEFONOS CYBER,AVISO,NULL,No existe el servidor vinculado 192.168.50.53: se usan las quejas migradas y la última lectura (0).
+TELEFONOS CYBER,AVISO,NULL,No existe CYBER.dbo.CAT_PNM: se usa el plan de numeración cargado (0 rangos).
+TELEFONOS,AVISO,NULL,cfg.PLAN_NUMERACION está vacío: no se puede exigir el plan y todos los teléfonos salen como fijos.
+EXPORTAR AUTOMATICO,ERROR,NULL,No se pudo crear la carpeta (0x80042732 Output values of type Object are not allowed in result sets.). ¿Está activado 'Ole Automation Procedures' y la cuenta de SQL Server puede escribir ahí?
+HALLAZGO,AVISO,NULL,No se pudieron escribir los archivos: No se pudo crear la carpeta (0x80042732 Output values of type Object are not allowed in result sets.). ¿Está activado 'Ole Automation Procedures' y la cuenta de SQL Server puede escribir ahí?
+CORRIDA,ERROR,NULL,Se cortó en la prueba de entorno
