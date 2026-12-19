@@ -1,13 +1,14 @@
 Warning: Null value is eliminated by an aggregate or other SET operation.
 Warning: Null value is eliminated by an aggregate or other SET operation.
-=== Banbaj · diagnóstico 2026-12-18 17:54:44 ===
+=== Banbaj · diagnóstico 2026-12-18 19:09:58 ===
 Servidor: STCSVASIGNAC044\MULTISQLSERVER · Base: BNABAJ_486 · Usuario: acfvm · Cliente: 486 · @escribir = 1 · @cyber = 1
 Versión: Microsoft SQL Server 2017 (RTM) - 14.0.1000.169 (X64)  	Aug 22 2017 17:04:49  	Copyright (C) 2017 Microsoft Corporation 	Enterprise Edition (64-bit) on Windows 10 Pro 10.0 <X64> (Build 26300: ) (Hypervisor) 
 50 OK · 3 avisos · 8 fallas
  
->> FALLA · Conexiones · Stores de Banbaj instalados y válidos (de 3)
-  Valor: 1
-  Qué hacer: El DBA instala cyber/486/oracle/JSP_CORREOS_486_BANBAJ.sql, JSP_TEL_REMESA_486_BANBAJ.sql y JSP_TELEFONOS_DEPURA_486.sql (stores nuevos; los de producción no se tocan) y da EXECUTE.
+>> FALLA · Conexiones · Stores de Banbaj en CYBER (existe, VALID y con EXECUTE)
+  Valor: JSP_CORREOS_486_BANBAJ: VALID · JSP_TEL_REMESA_486_BANBAJ: INVALID · JSP_TELEFONOS_DEPURA_486: INVALID
+  Qué hacer: Faltan o no sirven: RCVRY.JSP_TEL_REMESA_486_BANBAJ, RCVRY.JSP_TELEFONOS_DEPURA_486. El DBA los instala desde cyber/486/oracle/ (stores nuevos; los de producción no se tocan) y da EXECUTE al usuario del servidor vinculado. Sin el de teléfonos, el arribo de teléfonos se detiene antes de 
+    tocar CYBER.
  
 >> AVISO · Carpetas · Carpeta de entrada de hoy (MAESTRA_TDC, MAESTRA_CONSUMO, MAESTRA_HIPO, SALDOS_TDC, SALDOS_CONS, PAGOS)
   Valor: C:\Banbaj\entradas\2026\diciembre\18\
@@ -116,8 +117,8 @@ Versión: Microsoft SQL Server 2017 (RTM) - 14.0.1000.169 (X64)  	Aug 22 2017 17:
 
 (0 rows affected)
 
-(6 rows affected)
+(7 rows affected)
 
 (5 rows affected)
 
-Completion time: 2026-12-18T17:54:45.6019249-06:00
+Completion time: 2026-12-18T19:09:59.5741599-06:00

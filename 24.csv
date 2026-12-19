@@ -1,0 +1,20 @@
+﻿32,ASIG,2026-12-17,REVERTIDA,0,2026-12-17 21:20:13,2026-12-17 21:21:26,Revertida (estatus previo OK). Lo que ya se haya arribado a CYBER no se revierte.
+31,ACT,2026-12-17,OK,0,2026-12-17 21:16:29,2026-12-17 21:16:45,Archivos: 3 · devoluciones: 20
+30,ASIG,2026-12-17,REVERTIDA,0,2026-12-17 20:57:27,2026-12-17 20:58:45,Revertida (estatus previo OK). Lo que ya se haya arribado a CYBER no se revierte.
+29,ACT,2026-12-17,REVERTIDA,0,2026-12-17 20:56:53,2026-12-17 20:57:10,Revertida (estatus previo OK). Lo que ya se haya arribado a CYBER no se revierte.
+28,PRUEBA,2026-12-17,CANCELADA,0,2026-12-17 20:55:48,2026-12-17 20:56:07,Prueba de lectura: no tocó el DAT
+27,PRUEBA,2026-12-17,CANCELADA,0,2026-12-17 20:55:35,2026-12-17 20:55:48,Prueba de lectura: no tocó el DAT
+26,ASIG,2026-12-17,ERROR,1,2026-12-17 20:06:48,2026-12-17 20:06:48,"El archivo BASE MAESTRA_CONSUMO 17-12-2026 - SERTEC.csv se modificó hace -338 minuto(s): puede estar copiándose todavía. Se lee cuando tenga 10 minutos sin cambios (ARCHIVO_MIN_ESTABLE); vuelve a correr en unos minutos. · Revertida automáticamente: el DAT, el histórico, los folios y la base maestra "
+25,ASIG,2026-12-17,ERROR,1,2026-12-17 20:02:14,2026-12-17 20:02:14,"El archivo BASE MAESTRA_CONSUMO 17-12-2026 - SERTEC.csv se modificó hace -342 minuto(s): puede estar copiándose todavía. Se lee cuando tenga 10 minutos sin cambios (ARCHIVO_MIN_ESTABLE); vuelve a correr en unos minutos. · Revertida automáticamente: el DAT, el histórico, los folios y la base maestra "
+24,ACT,2026-12-17,REVERTIDA,0,2026-12-17 20:01:38,2026-12-17 20:01:56,Revertida (estatus previo OK). Lo que ya se haya arribado a CYBER no se revierte.
+23,ACT,2026-12-17,ERROR,1,2026-12-17 19:54:49,2026-12-17 19:54:49,"El archivo SERTEC_Saldos_tdc.txt se modificó hace 7 minuto(s): puede estar copiándose todavía. Se lee cuando tenga 10 minutos sin cambios (ARCHIVO_MIN_ESTABLE); vuelve a correr en unos minutos. · Revertida automáticamente: el DAT, el histórico, los folios y la base maestra quedaron como antes de la "
+22,ACT,2026-12-17,ERROR,1,2026-12-17 19:52:29,2026-12-17 19:52:29,"El archivo SERTEC_Saldos_tdc.txt se modificó hace 5 minuto(s): puede estar copiándose todavía. Se lee cuando tenga 10 minutos sin cambios (ARCHIVO_MIN_ESTABLE); vuelve a correr en unos minutos. · Revertida automáticamente: el DAT, el histórico, los folios y la base maestra quedaron como antes de la "
+21,PRUEBA,2026-12-17,CANCELADA,0,2026-12-17 19:50:23,2026-12-17 19:50:43,Prueba de lectura: no tocó el DAT
+20,PRUEBA,2026-12-17,CANCELADA,0,2026-12-17 19:50:08,2026-12-17 19:50:23,Prueba de lectura: no tocó el DAT
+19,ASIG,2026-12-08,REVERTIDA,0,2026-12-09 21:03:33,2026-12-09 21:04:34,Revertida (estatus previo OK). Lo que ya se haya arribado a CYBER no se revierte.
+18,PRUEBA,2026-12-08,CANCELADA,0,2026-12-09 21:02:49,2026-12-09 21:02:57,Prueba de lectura: no tocó el DAT
+17,PRUEBA,2026-12-08,CANCELADA,0,2026-12-09 21:02:36,2026-12-09 21:02:49,Prueba de lectura: no tocó el DAT
+16,ASIG,2026-12-08,REVERTIDA,0,2026-12-09 18:33:07,2026-12-09 18:34:09,Revertida (estatus previo OK). Lo que ya se haya arribado a CYBER no se revierte.
+15,ASIG,2026-12-08,REVERTIDA,0,2026-12-09 15:14:58,2026-12-09 15:16:11,Revertida (estatus previo OK). Lo que ya se haya arribado a CYBER no se revierte.
+14,ACT,2026-12-08,OK,0,2026-12-08 20:52:46,2026-12-08 20:53:01,Archivos: 3 · devoluciones: 17
+13,ASIG,2026-12-08,ERROR,1,2026-12-08 20:23:16,2026-12-08 20:23:16,"No se recibió ningún archivo para este proceso. · Revertida automáticamente: el DAT, el histórico, los folios y la base maestra quedaron como antes de la corrida."

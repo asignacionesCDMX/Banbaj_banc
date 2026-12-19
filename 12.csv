@@ -1,0 +1,6 @@
+﻿ASIG,MAESTRA_CONSUMO,CONSUMO,C:\Banbaj\entradas\2026\diciembre\18\,BASE MAESTRA[_]CONSUMO%.csv,NO,0,NULL,NULL
+ASIG,MAESTRA_HIPO,HIPOTECARIO,C:\Banbaj\entradas\2026\diciembre\18\,BASE MAESTRA[_]HIPOTECARIO%.csv,NO,0,NULL,NULL
+ASIG,MAESTRA_TDC,TDC,C:\Banbaj\entradas\2026\diciembre\18\,BASE MAESTRA[_]TARJETA%.csv,NO,0,NULL,NULL
+ACT,PAGOS,NULL,C:\Banbaj\entradas\2026\diciembre\18\,SERTEC[_]Pagos%.txt,NO,0,NULL,NULL
+ACT,SALDOS_CONS,CONSUMO,C:\Banbaj\entradas\2026\diciembre\18\,SERTEC[_]Saldos[_]Cons%.txt,NO,0,NULL,NULL
+ACT,SALDOS_TDC,TDC,C:\Banbaj\entradas\2026\diciembre\18\,SERTEC[_]Saldos[_]tdc%.txt,NO,0,NULL,NULL

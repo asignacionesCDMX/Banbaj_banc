@@ -1,0 +1,40 @@
+﻿32,HALLAZGO,AVISO,NULL,Depuración de teléfonos en CYBER con error: Could not execute statement on remote server 'CYBER'.,2026-12-17 21:23:52
+32,ARRIBO TELEFONOS,ERROR,NULL,Could not execute statement on remote server 'CYBER'.,2026-12-17 21:23:52
+32,EXPORTAR AUTOMATICO,ERROR,NULL,Argument data type nvarchar is invalid for argument 2 of string_agg function.,2026-12-17 21:23:50
+32,HALLAZGO,AVISO,NULL,No se pudieron escribir los archivos: Argument data type nvarchar is invalid for argument 2 of string_agg function.,2026-12-17 21:22:07
+32,EXPORTAR AUTOMATICO,ERROR,NULL,Argument data type nvarchar is invalid for argument 2 of string_agg function.,2026-12-17 21:22:07
+32,ASIG AVISOS LLAVE,AVISO,2,"Riesgos con otro RFC que el del DAT: 2 (99999999, 99999999)",2026-12-17 21:20:40
+32,CARGA MAESTRA_HIPO,AVISO,0,No se encontró el archivo con el patrón indicado.,2026-12-17 21:20:36
+32,VALIDACION DATOS MAESTRA_CONSUMO,AVISO,41,"41 reglas revisadas · CORREO1 CORREO: 5 de 4170 (0.12 %, tolera 2.00 %)",2026-12-17 21:20:30
+32,CARGA MAESTRA_TDC,AVISO,0,No se encontró el archivo con el patrón indicado.,2026-12-17 21:20:14
+31,HALLAZGO,AVISO,NULL,Pagos que no subieron a CYBER: 57 de 111 pagos arribados en el SCBPAG no aparecen en CYBER a las 21:18.,2026-12-17 21:18:44
+31,CUADRE AUTOMATICO,AVISO,57,57 de 111 pagos arribados en el SCBPAG no aparecen en CYBER a las 21:18.,2026-12-17 21:18:44
+31,CUADRE PAGOS,AVISO,57,Arribados: 111 · en CYBER hoy: 54 · no subieron: 57,2026-12-17 21:18:43
+31,HALLAZGO,AVISO,NULL,"Retiro con pasos pendientes: El retiro ya se aplicó en el DAT, pero quedaron pasos sin terminar · archivos/ZIP/correo.",2026-12-17 21:16:53
+31,RETIRO ARCHIVOS,ERROR,NULL,Argument data type nvarchar is invalid for argument 2 of string_agg function.,2026-12-17 21:16:48
+31,ETIQUETA6 BLANQUEO,AVISO,NULL,"Tramos que no están en los catálogos ETIQUETA6_SEG_*: CONSUMO - (1), CONSUMO 0 (7), TDC NORM (1). Se blanquearon; si alguno es elegible, agrégalo con cfg.sp_catalogo_alta (destino SI) y vuelve a etiquetar.",2026-12-17 21:16:44
+31,ACT PAGOS REPETIDOS,AVISO,10,"Pagos repetidos en el archivo (mismo crédito, importe y fecha): 10 grupos (9999999999 (2 veces), 9999999999 (2 veces), 9999999999 (2 veces), 9999999999 (2 veces), 99999999 (2 veces)). Se arribaron todos.",2026-12-17 21:16:43
+31,RETIRO_CONSUMO,AVISO,11,Consumo sin tramo o sin saldo,2026-12-17 21:16:42
+31,RETIRO_TDC,AVISO,9,"TDC cerrada, normalizada o sin saldo",2026-12-17 21:16:42
+31,VALIDACION DATOS PAGOS,AVISO,3,"3 reglas revisadas, sin anomalías",2026-12-17 21:16:42
+31,VALIDACION DATOS SALDOS_CONS,AVISO,12,"12 reglas revisadas · DES_PROD CRUCE_DAT: 77 de 5054 (1.52 %, tolera 30.00 %)",2026-12-17 21:16:41
+31,VALIDACION DATOS SALDOS_TDC,AVISO,9,"9 reglas revisadas · RIESGO CRUCE_DAT: 95 de 1834 (5.18 %, tolera 30.00 %)",2026-12-17 21:16:32
+30,HALLAZGO,AVISO,NULL,No se pudieron escribir los archivos: Argument data type nvarchar is invalid for argument 2 of string_agg function.,2026-12-17 20:59:28
+30,EXPORTAR AUTOMATICO,ERROR,NULL,Argument data type nvarchar is invalid for argument 2 of string_agg function.,2026-12-17 20:59:28
+30,ASIG AVISOS LLAVE,AVISO,2,"Riesgos con otro RFC que el del DAT: 2 (99999999, 99999999)",2026-12-17 20:57:54
+30,CARGA MAESTRA_HIPO,AVISO,0,No se encontró el archivo con el patrón indicado.,2026-12-17 20:57:49
+30,VALIDACION DATOS MAESTRA_CONSUMO,AVISO,41,"41 reglas revisadas · CORREO1 CORREO: 5 de 4170 (0.12 %, tolera 2.00 %)",2026-12-17 20:57:43
+30,CARGA MAESTRA_TDC,AVISO,0,No se encontró el archivo con el patrón indicado.,2026-12-17 20:57:27
+29,CYBER EJECUTA,AVISO,6780,"ACT_PVS_REE: 6780 sentencias NO ejecutadas en CYBER (CYBER_SOLO_LECTURA = 1, modo de prueba)",2026-12-17 20:57:23
+29,CYBER EJECUTA,AVISO,6716,"ACT_PAGMIN: 6716 sentencias NO ejecutadas en CYBER (CYBER_SOLO_LECTURA = 1, modo de prueba)",2026-12-17 20:57:21
+29,CYBER EJECUTA,AVISO,4977,"ACT_VENCIDO: 4977 sentencias NO ejecutadas en CYBER (CYBER_SOLO_LECTURA = 1, modo de prueba)",2026-12-17 20:57:18
+29,CYBER EJECUTA,AVISO,6716,"ACT_SALDOS: 6716 sentencias NO ejecutadas en CYBER (CYBER_SOLO_LECTURA = 1, modo de prueba)",2026-12-17 20:57:16
+29,HALLAZGO,AVISO,NULL,"Retiro con pasos pendientes: El retiro ya se aplicó en el DAT, pero quedaron pasos sin terminar · archivos/ZIP/correo.",2026-12-17 20:57:13
+29,CYBER EJECUTA,AVISO,20,"RETIRO: 20 sentencias NO ejecutadas en CYBER (CYBER_SOLO_LECTURA = 1, modo de prueba)",2026-12-17 20:57:13
+29,RETIRO ARCHIVOS,ERROR,NULL,Argument data type nvarchar is invalid for argument 2 of string_agg function.,2026-12-17 20:57:13
+29,ETIQUETA6 BLANQUEO,AVISO,NULL,"Tramos que no están en los catálogos ETIQUETA6_SEG_*: CONSUMO - (1), CONSUMO 0 (7), TDC NORM (1). Se blanquearon; si alguno es elegible, agrégalo con cfg.sp_catalogo_alta (destino SI) y vuelve a etiquetar.",2026-12-17 20:57:08
+29,ACT PAGOS REPETIDOS,AVISO,10,"Pagos repetidos en el archivo (mismo crédito, importe y fecha): 10 grupos (9999999999 (2 veces), 9999999999 (2 veces), 9999999999 (2 veces), 9999999999 (2 veces), 99999999 (2 veces)). Se arribaron todos.",2026-12-17 20:57:07
+29,RETIRO_CONSUMO,AVISO,11,Consumo sin tramo o sin saldo,2026-12-17 20:57:06
+29,RETIRO_TDC,AVISO,9,"TDC cerrada, normalizada o sin saldo",2026-12-17 20:57:06
+29,VALIDACION DATOS PAGOS,AVISO,3,"3 reglas revisadas, sin anomalías",2026-12-17 20:57:06
+29,VALIDACION DATOS SALDOS_CONS,AVISO,12,"12 reglas revisadas · DES_PROD CRUCE_DAT: 77 de 5054 (1.52 %, tolera 30.00 %)",2026-12-17 20:57:04

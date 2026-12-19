@@ -1,0 +1,6 @@
+﻿SALDOS_TDC,ACT,TDC,C:\Banbaj\entradas\2026\diciembre\18\,SERTEC[_]Saldos[_]tdc%.txt
+SALDOS_CONS,ACT,CONSUMO,C:\Banbaj\entradas\2026\diciembre\18\,SERTEC[_]Saldos[_]Cons%.txt
+PAGOS,ACT,NULL,C:\Banbaj\entradas\2026\diciembre\18\,SERTEC[_]Pagos%.txt
+MAESTRA_TDC,ASIG,TDC,C:\Banbaj\entradas\2026\diciembre\18\,BASE MAESTRA[_]TARJETA%.csv
+MAESTRA_CONSUMO,ASIG,CONSUMO,C:\Banbaj\entradas\2026\diciembre\18\,BASE MAESTRA[_]CONSUMO%.csv
+MAESTRA_HIPO,ASIG,HIPOTECARIO,C:\Banbaj\entradas\2026\diciembre\18\,BASE MAESTRA[_]HIPOTECARIO%.csv

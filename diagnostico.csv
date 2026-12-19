@@ -10,9 +10,9 @@ Credenciales,"Credencial PNM_SQL (SQL Server 192.168.50.51, plan de numeración;
 Credenciales,Las contraseñas se pueden descifrar en este servidor,OK,NULL,NULL,NULL
 Credenciales,CYBER_ORACLE_ORIGEN con puerto y servicio,OK,192.168.90.10:1521/SERTECP,NULL,NULL
 Conexiones,Conexión a CYBER (Oracle),OK,1,NULL,NULL
-Conexiones,Cuentas activas del 486 en DELQMST,OK,6697,NULL,NULL
-Conexiones,Stores de Banbaj instalados y válidos (de 3),FALLA,1,"El DBA instala cyber/486/oracle/JSP_CORREOS_486_BANBAJ.sql, JSP_TEL_REMESA_486_BANBAJ.sql y JSP_TELEFONOS_DEPURA_486.sql (stores nuevos; los de producción no se tocan) y da EXECUTE.",NULL
+Conexiones,Cuentas activas del 486 en DELQMST,OK,6924,NULL,NULL
 Conexiones,Ladas válidas en PHNVAL,OK,459,NULL,NULL
+Conexiones,"Stores de Banbaj en CYBER (existe, VALID y con EXECUTE)",FALLA,JSP_CORREOS_486_BANBAJ: VALID · JSP_TEL_REMESA_486_BANBAJ: INVALID · JSP_TELEFONOS_DEPURA_486: INVALID,"Faltan o no sirven: RCVRY.JSP_TEL_REMESA_486_BANBAJ, RCVRY.JSP_TELEFONOS_DEPURA_486. El DBA los instala desde cyber/486/oracle/ (stores nuevos; los de producción no se tocan) y da EXECUTE al usuario del servidor vinculado. Sin el de teléfonos, el arribo de teléfonos se detiene antes de tocar CYBER.",NULL
 Conexiones,Conexión a 192.168.50.53 (quejas de teléfonos),OK,NULL,NULL,NULL
 Conexiones,"Quejas (telbaj, telbaj1, TENOVA1) se leen juntas",OK,542133,NULL,NULL
 Conexiones,Conexión a 192.168.50.51 (plan de numeración),OK,NULL,NULL,NULL
@@ -29,7 +29,7 @@ Jobs,Job Banbaj 486 diario,FALLA,DESHABILITADO · última: —  · siguiente: 20
 Jobs,Job Banbaj 486 ladas,OK,habilitado · última: —  · siguiente: 2027-01-01 06:00:00,NULL,NULL
 Jobs,Job Banbaj 486 mantenimiento,OK,habilitado · última: OK Dec 13 2026  6:00AM · siguiente: 2026-12-20 06:00:00,NULL,NULL
 Jobs,Job Banbaj 486 respaldo,OK,habilitado · última: OK Dec 17 2026 11:00PM · siguiente: 2026-12-18 23:00:00,NULL,NULL
-Jobs,Job Banbaj 486 respaldo log,OK,habilitado · última: OK Dec 18 2026  5:15PM · siguiente: 2026-12-18 18:15:00,NULL,NULL
+Jobs,Job Banbaj 486 respaldo log,OK,habilitado · última: OK Dec 18 2026  6:15PM · siguiente: 2026-12-18 19:15:00,NULL,NULL
 Jobs,Job Banbaj 486 administrador BD,OK,habilitado · última: OK Dec 18 2026  5:00AM · siguiente: 2026-12-19 05:00:00,NULL,NULL
 Operación,Corridas en ERROR o CANCELADA (7 días),AVISO,4,"SELECT ID_CORRIDA, PROCESO, ESTATUS, MENSAJE FROM ops.CORRIDA WHERE ESTATUS IN ('ERROR', 'CANCELADA') ORDER BY ID_CORRIDA DESC;. CANCELADA = la detuvo una validación: el correo VALIDACION_ENTRADA_486 dice qué corregir. ERROR = ver los pasos con error de abajo. Ya corregido, correr a mano: EXEC ops.sp_actualizacion_486 @fecha = 'AAAA-MM-DD'; o EXEC ops.sp_asignacion_486 @fecha = 'AAAA-MM-DD';",NULL
 Operación,Retrocesos automáticos fallidos (30 días),OK,0,NULL,NULL
@@ -49,7 +49,7 @@ Datos,"Plan de numeración (cfg.PLAN_NUMERACION, rangos)",OK,176833,NULL,NULL
 Datos,Ladas válidas (cfg.PHNVAL),OK,459,NULL,NULL
 Datos,Quejas de teléfonos leídas de CYBER (cfg.TEL_QUEJA_CYBER),OK,380072,NULL,NULL
 Datos,Consecutivo de folios,OK,1,NULL,NULL
-Datos,Cuentas en el DAT,OK,6696,NULL,NULL
+Datos,Cuentas en el DAT,OK,6697,NULL,NULL
 Datos,Respaldos para el retroceso,OK,15,NULL,NULL
 Datos,Cuentas del DAT sin riesgo (llave),OK,0,NULL,NULL
 Datos,Riesgos repetidos en el DAT,OK,0,NULL,NULL
