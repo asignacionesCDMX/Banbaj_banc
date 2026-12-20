@@ -1,20 +1,12 @@
 Warning: Null value is eliminated by an aggregate or other SET operation.
 Warning: Null value is eliminated by an aggregate or other SET operation.
-=== Banbaj · diagnóstico 2026-12-18 20:33:47 ===
+=== Banbaj · diagnóstico 2026-12-20 11:19:11 ===
 Servidor: STCSVASIGNAC044\MULTISQLSERVER · Base: BNABAJ_486 · Usuario: acfvm · Cliente: 486 · @escribir = 1 · @cyber = 1
 Versión: Microsoft SQL Server 2017 (RTM) - 14.0.1000.169 (X64)  	Aug 22 2017 17:04:49  	Copyright (C) 2017 Microsoft Corporation 	Enterprise Edition (64-bit) on Windows 10 Pro 10.0 <X64> (Build 26300: ) (Hypervisor) 
-50 OK · 3 avisos · 8 fallas
- 
->> FALLA · Conexiones · Stores de Banbaj en CYBER (existe, VALID y con EXECUTE)
-  Valor: JSP_CORREOS_486_BANBAJ: VALID · JSP_TEL_REMESA_486_BANBAJ: INVALID · JSP_TELEFONOS_DEPURA_486: INVALID
-  Qué hacer: Faltan o no sirven: RCVRY.JSP_TEL_REMESA_486_BANBAJ, RCVRY.JSP_TELEFONOS_DEPURA_486. El DBA los instala desde cyber/486/oracle/ (stores nuevos; los de producción no se tocan) y da EXECUTE al usuario del servidor vinculado. INVALID = existe pero no compila (le falta una tabla, una column
-    a o un permiso): los errores de Oracle van en "Error completo". Sin el de teléfonos, el arribo de teléfonos se detiene antes de tocar CYBER.
-  Error completo: Errores de compilación en CYBER (all_errors): JSP_TELEFONOS_DEPURA_486 linea 81, col 66: PL/SQL: ORA-00904: "SQLERRM": identificador no válido | JSP_TELEFONOS_DEPURA_486 linea 81, col 9: PL/SQL: SQL Statement ignored | JSP_TELEFONOS_DEPURA_486 linea 82, col 98: PL/SQL: ORA-00984: c
-    olumna no permitida aquí | JSP_TELEFONOS_DEPURA_486 linea 82, col 9: PL/SQL: SQL Statement ignored | JSP_TEL_REMESA_486_BANBAJ linea 121, col 78: PL/SQL: ORA-00904: "SQLERRM": identificador no válido | JSP_TEL_REMESA_486_BANBAJ linea 121, col 9: PL/SQL: SQL Statement ignored | JSP_TEL_REMESA_486
-    _BANBAJ linea 122, col 98: PL/SQL: ORA-00984: columna no permitida aquí | JSP_TEL_REMESA_486_BANBAJ linea 122, col 9: PL/SQL: SQL Statement ignored
+51 OK · 3 avisos · 7 fallas
  
 >> AVISO · Carpetas · Carpeta de entrada de hoy (MAESTRA_TDC, MAESTRA_CONSUMO, MAESTRA_HIPO, SALDOS_TDC, SALDOS_CONS, PAGOS)
-  Valor: C:\Banbaj\entradas\2026\diciembre\18\
+  Valor: C:\Banbaj\entradas\2026\diciembre\20\
   Qué hacer: Normal si hoy no ha llegado nada. Si ya llegaron archivos: la cuenta del servicio necesita Lectura en esa carpeta de red, o la ruta de cfg.ARCHIVO está mal (UPDATE cfg.ARCHIVO SET RUTA = N'…' WHERE CLIENTE = '486' AND CODIGO = '…';).
  
 >> FALLA · Jobs · Job Banbaj 486 diario
@@ -135,4 +127,4 @@ Versión: Microsoft SQL Server 2017 (RTM) - 14.0.1000.169 (X64)  	Aug 22 2017 17:
 
 (5 rows affected)
 
-Completion time: 2026-12-18T20:33:48.3833534-06:00
+Completion time: 2026-12-20T11:19:12.2173008-06:00

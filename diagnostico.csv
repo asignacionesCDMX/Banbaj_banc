@@ -12,13 +12,13 @@ Credenciales,CYBER_ORACLE_ORIGEN con puerto y servicio,OK,192.168.90.10:1521/SER
 Conexiones,Conexión a CYBER (Oracle),OK,1,NULL,NULL
 Conexiones,Cuentas activas del 486 en DELQMST,OK,6924,NULL,NULL
 Conexiones,Ladas válidas en PHNVAL,OK,459,NULL,NULL
-Conexiones,"Stores de Banbaj en CYBER (existe, VALID y con EXECUTE)",FALLA,JSP_CORREOS_486_BANBAJ: VALID · JSP_TEL_REMESA_486_BANBAJ: INVALID · JSP_TELEFONOS_DEPURA_486: INVALID,"Faltan o no sirven: RCVRY.JSP_TEL_REMESA_486_BANBAJ, RCVRY.JSP_TELEFONOS_DEPURA_486. El DBA los instala desde cyber/486/oracle/ (stores nuevos; los de producción no se tocan) y da EXECUTE al usuario del servidor vinculado. INVALID = existe pero no compila (le falta una tabla, una columna o un permiso): los errores de Oracle van en ""Error completo"". Sin el de teléfonos, el arribo de teléfonos se detiene antes de tocar CYBER.","Errores de compilación en CYBER (all_errors): JSP_TELEFONOS_DEPURA_486 linea 81, col 66: PL/SQL: ORA-00904: ""SQLERRM"": identificador no válido | JSP_TELEFONOS_DEPURA_486 linea 81, col 9: PL/SQL: SQL Statement ignored | JSP_TELEFONOS_DEPURA_486 linea 82, col 98: PL/SQL: ORA-00984: columna no permitida aquí | JSP_TELEFONOS_DEPURA_486 linea 82, col 9: PL/SQL: SQL Statement ignored | JSP_TEL_REMESA_486_BANBAJ linea 121, col 78: PL/SQL: ORA-00904: ""SQLERRM"": identificador no válido | JSP_TEL_REMESA_486_BANBAJ linea 121, col 9: PL/SQL: SQL Statement ignored | JSP_TEL_REMESA_486_BANBAJ linea 122, col 98: PL/SQL: ORA-00984: columna no permitida aquí | JSP_TEL_REMESA_486_BANBAJ linea 122, col 9: PL/SQL: SQL Statement ignored"
+Conexiones,"Stores de Banbaj en CYBER (existe, VALID y con EXECUTE)",OK,JSP_CORREOS_486_BANBAJ: VALID · JSP_TEL_REMESA_486_BANBAJ: VALID · JSP_TELEFONOS_DEPURA_486: VALID,NULL,NULL
 Conexiones,Conexión a 192.168.50.53 (quejas de teléfonos),OK,NULL,NULL,NULL
 Conexiones,"Quejas (telbaj, telbaj1, TENOVA1) se leen juntas",OK,542133,NULL,NULL
 Conexiones,Conexión a 192.168.50.51 (plan de numeración),OK,NULL,NULL,NULL
 Conexiones,Plan de numeración en CYBER.dbo.CAT_PNM (192.168.50.51),OK,176833,NULL,NULL
 Carpetas,Carpeta de salida (RUTA_SALIDA): crear carpeta y escribir,OK,C:\BANBAJ\486\SALIDA\,NULL,NULL
-Carpetas,"Carpeta de entrada de hoy (MAESTRA_TDC, MAESTRA_CONSUMO, MAESTRA_HIPO, SALDOS_TDC, SALDOS_CONS, PAGOS)",AVISO,C:\Banbaj\entradas\2026\diciembre\18\,"Normal si hoy no ha llegado nada. Si ya llegaron archivos: la cuenta del servicio necesita Lectura en esa carpeta de red, o la ruta de cfg.ARCHIVO está mal (UPDATE cfg.ARCHIVO SET RUTA = N'…' WHERE CLIENTE = '486' AND CODIGO = '…';).",NULL
+Carpetas,"Carpeta de entrada de hoy (MAESTRA_TDC, MAESTRA_CONSUMO, MAESTRA_HIPO, SALDOS_TDC, SALDOS_CONS, PAGOS)",AVISO,C:\Banbaj\entradas\2026\diciembre\20\,"Normal si hoy no ha llegado nada. Si ya llegaron archivos: la cuenta del servicio necesita Lectura en esa carpeta de red, o la ruta de cfg.ARCHIVO está mal (UPDATE cfg.ARCHIVO SET RUTA = N'…' WHERE CLIENTE = '486' AND CODIGO = '…';).",NULL
 ZIP,7-Zip instalado (RUTA_7ZIP),OK,C:\Program Files\7-Zip\7z.exe,NULL,NULL
 ZIP,Armar un ZIP con contraseña en RUTA_SALIDA (como el de retiros),OK,C:\BANBAJ\486\SALIDA\_diagnostico_banbaj.zip,NULL,NULL
 Correo,Perfil de Database Mail asig.486.cdmx,OK,existe,NULL,NULL
@@ -27,10 +27,10 @@ Correo,Correos atorados sin enviar (más de 30 min),OK,0,NULL,NULL
 Correo,Envíos de Banbaj con ERROR o SIN_DESTINO (7 días),OK,0,NULL,NULL
 Jobs,Job Banbaj 486 diario,FALLA,DESHABILITADO · última: —  · siguiente: 2026-12-11 19:30:00,"Habilitar el job y su programación (o apagar el modo de prueba, que los deshabilita).",NULL
 Jobs,Job Banbaj 486 ladas,OK,habilitado · última: —  · siguiente: 2027-01-01 06:00:00,NULL,NULL
-Jobs,Job Banbaj 486 mantenimiento,OK,habilitado · última: OK Dec 13 2026  6:00AM · siguiente: 2026-12-20 06:00:00,NULL,NULL
-Jobs,Job Banbaj 486 respaldo,OK,habilitado · última: OK Dec 17 2026 11:00PM · siguiente: 2026-12-18 23:00:00,NULL,NULL
-Jobs,Job Banbaj 486 respaldo log,OK,habilitado · última: OK Dec 18 2026  8:15PM · siguiente: 2026-12-18 21:15:00,NULL,NULL
-Jobs,Job Banbaj 486 administrador BD,OK,habilitado · última: OK Dec 18 2026  5:00AM · siguiente: 2026-12-19 05:00:00,NULL,NULL
+Jobs,Job Banbaj 486 mantenimiento,OK,habilitado · última: OK Dec 20 2026  6:00AM · siguiente: 2026-12-27 06:00:00,NULL,NULL
+Jobs,Job Banbaj 486 respaldo,OK,habilitado · última: OK Dec 19 2026 11:00PM · siguiente: 2026-12-20 23:00:00,NULL,NULL
+Jobs,Job Banbaj 486 respaldo log,OK,habilitado · última: OK Dec 20 2026 11:15AM · siguiente: 2026-12-20 11:15:00,NULL,NULL
+Jobs,Job Banbaj 486 administrador BD,OK,habilitado · última: OK Dec 20 2026  5:00AM · siguiente: 2026-12-21 05:00:00,NULL,NULL
 Operación,Corridas en ERROR o CANCELADA (7 días),AVISO,4,"SELECT ID_CORRIDA, PROCESO, ESTATUS, MENSAJE FROM ops.CORRIDA WHERE ESTATUS IN ('ERROR', 'CANCELADA') ORDER BY ID_CORRIDA DESC;. CANCELADA = la detuvo una validación: el correo VALIDACION_ENTRADA_486 dice qué corregir. ERROR = ver los pasos con error de abajo. Ya corregido, correr a mano: EXEC ops.sp_actualizacion_486 @fecha = 'AAAA-MM-DD'; o EXEC ops.sp_asignacion_486 @fecha = 'AAAA-MM-DD';",NULL
 Operación,Retrocesos automáticos fallidos (30 días),OK,0,NULL,NULL
 Operación,Paso con ERROR (7 días): RETIRO ARCHIVOS,FALLA,"5 veces, última corrida 31","Argument data type nvarchar is invalid for argument 2 of string_agg function. · Toda la corrida: SELECT PASO, ESTATUS, MENSAJE FROM ops.BITACORA WHERE ID_CORRIDA = 31 ORDER BY ID;","Último error de RETIRO ARCHIVOS (corrida 31, 2026-12-18 20:27:35): Argument data type nvarchar is invalid for argument 2 of string_agg function."
