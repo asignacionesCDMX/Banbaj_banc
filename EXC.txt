@@ -1,0 +1,6 @@
+EXEC ops.sp_reportes_operacion 44;
+
+Msg 8522, Level 16, State 3, Line 1
+Microsoft Distributed Transaction Coordinator (MS DTC) has stopped this transaction.
+
+Completion time: 2026-12-27T11:41:05.9005272-06:00
