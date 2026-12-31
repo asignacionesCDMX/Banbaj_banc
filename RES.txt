@@ -1,0 +1,4 @@
+Msg 207, Level 16, State 1, Procedure sp_asig_alta, Line 47 [Batch Start Line 359]
+Invalid column name 'ORDEN_ORIGEN'.
+
+Completion time: 2026-12-31T15:22:19.2082257-06:00
